@@ -17,7 +17,7 @@ namespace Dsw2026Ej8
             {
                 if (nota != null && nota >= 0 && nota <= 10)
                 {
-                    suma = suma + (double)nota; 
+                    suma = suma + (double)nota;
                     contador = contador + 1;
                 }
             }
