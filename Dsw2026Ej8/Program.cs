@@ -26,7 +26,6 @@ namespace Dsw2026Ej8
             // Console.WriteLine($"Resultado Wholesale: {p5.ObtenerImporteFinal(venta2)}");
 
             Problema6 p6 = new Problema6();
-
             string ejemplo = " ab 123 x ";
             string resultado = p6.NormalizarCodigoProducto(ejemplo);
             Console.WriteLine($"Original: '{ejemplo}'");
